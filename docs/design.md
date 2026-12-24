@@ -118,6 +118,7 @@ hackernews/entities.lua    HTML 4.01 named character references (generated data)
 - What we know about external services lives in two places only: URLs in `config.lua`, response field names in `model.lua`. The sanitizer makes **no** assumptions about HN's markup (§4.2).
 - Modules live under `hackernews/` because KOReader puts every plugin's folder on one shared module path, so a generic name like `model.lua` could collide with another plugin's.
 - KOReader names a plugin after its folder, so the plugin is `hn` (from `hn.koplugin`); `_meta.lua` must not set `name` (deprecated and ignored).
+- `version` in `_meta.lua` must match the release tag (`1.0.1` for `v1.0.1`): the AppStore plugin compares the two to offer updates.
 
 ### 3.1 Module contracts
 
